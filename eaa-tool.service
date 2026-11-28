@@ -1,14 +1,15 @@
+# Example unit. Set User and the paths for your server before installing.
 [Unit]
 Description=EAA / WCAG Accessibility Check (SCORM)
 After=network.target
 
 [Service]
 Type=simple
-User=ubuntu
-WorkingDirectory=/home/ubuntu/AI_Space/complete/eaa_tool
-Environment=SCORM_KIT=/home/ubuntu/AI_Space/complete/autonomous_lab/scorm-kit/bin/scorm-kit.js
+User=www-data
+WorkingDirectory=/opt/eaa-tool
+Environment=SCORM_KIT=/opt/scorm-kit/bin/scorm-kit.js
 Environment=NODE_BIN=/usr/bin/node
-ExecStart=/home/ubuntu/.local/bin/gunicorn app:app \
+ExecStart=/usr/local/bin/gunicorn app:app \
   --workers 2 \
   --worker-class gthread \
   --threads 2 \

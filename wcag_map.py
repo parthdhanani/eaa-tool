@@ -1,8 +1,10 @@
 """
 Maps scorm-kit a11y rule ids to WCAG 2.2 success criteria, conformance level,
 a plain-language fix, and a rough remediation time. The EU Accessibility Act
-(EAA, in force since June 2025) points at EN 301 549, which adopts WCAG Level A
-and AA; so every criterion below is EAA-relevant, flagged by level.
+(EAA, in force since June 2025) relies on EN 301 549, which builds on WCAG Level A
+and AA; so the criteria below are flagged by level. EN 301 549 v4.1.1 adopts
+WCAG 2.2; v3.2.1 (WCAG 2.1) stays the reference until v4.1.1 is cited in the EU
+Official Journal.
 
 fix_minutes is a deliberately conservative per-occurrence estimate used only to
 give teams a planning number, not a billing figure.
