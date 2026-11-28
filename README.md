@@ -4,7 +4,7 @@
 
 Upload a SCORM package (`.zip`), get back a WCAG 2.2 conformance report: score, blocking vs advisory findings, and a plain-language fix for every issue — grouped by success criterion, with a rough remediation-time estimate.
 
-Built for the [EU Accessibility Act](https://ec.europa.eu/social/main.jsp?catId=1202) (in force since June 2025), which points at EN 301 549 → WCAG 2.2 Level A/AA. Every rule this tool checks is mapped to a specific success criterion so a compliance report is traceable, not just a pass/fail badge.
+Built for the [EU Accessibility Act](https://ec.europa.eu/social/main.jsp?catId=1202) (in force since June 2025). Checks are mapped to WCAG 2.2 Level A/AA. The Act's technical standard, EN 301 549, moves to WCAG 2.2 in version 4.1.1; until that version is cited in the EU Official Journal, [v3.2.1 (WCAG 2.1) remains the reference](https://accessible-eu-centre.ec.europa.eu/content-corner/news/european-accessibility-standard-en-301-549-has-been-updated-2026-09-07_en) (checked November 2026). Every rule this tool checks is mapped to a specific success criterion so a compliance report is traceable, not just a pass/fail badge.
 
 ## What it checks
 
@@ -26,7 +26,7 @@ Requires Node.js and a checkout of [scorm-kit](https://github.com/parthdhanani/s
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `SCORM_KIT` | `~/AI_Space/complete/autonomous_lab/scorm-kit/bin/scorm-kit.js` | Path to the scorm-kit CLI |
+| `SCORM_KIT` | `../scorm-kit/bin/scorm-kit.js` (a checkout next to this one) | Path to the scorm-kit CLI |
 | `NODE_BIN` | `node` | Node executable |
 | `PORT` | `5051` | Dev server port |
 
